@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4e73df, #6f42c1);
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #1f1f2e;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #ddd;
+        }
+
+        .nav-links a:hover {
+            color: white;
+        }
+
+        .nav-buttons a {
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: white;
+        }
+
+        .book {
+            background-color: #6f42c1;
+            margin-right: 10px;
+        }
+
+        .create-btn {
+            background-color: #17a2b8;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        /* Card */
+        .registration-card {
+            background: white;
+            width: 900px;
+            display: flex;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Left Panel */
+        .left-panel {
+            width: 35%;
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .profile-placeholder {
+            background: #445b75;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .upload-btn {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #17a2b8;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Right Panel */
+        .right-panel {
+            width: 65%;
+            padding: 40px;
+        }
+
+        .right-panel h1 {
+            margin-bottom: 10px;
+            color: #4e73df;
+        }
+
+        .instructions {
+            font-size: 14px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        form input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .row div {
+            flex: 1;
+        }
+
+        .terms {
+            margin-top: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+        }
+
+        .submit-btn {
+            margin-top: 20px;
+            padding: 10px;
+            width: 100%;
+            background-color: #6f42c1;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #5a32a3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1f1f2e;
+            color: white;
+            font-size: 13px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">LOGO</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Fare Matrix</a></li>
+            <li><a href="#">Schedule</a></li>
+            <li><a href="#">Help</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="#" class="book">Book Now</a>
+            <a href="#" class="create-btn">Create Account</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="registration-card">
+
+            <div class="left-panel">
+                <div class="profile-placeholder">
+                    Profile Image
+                </div>
+                <input type="file">
+                <button class="upload-btn">Upload Photo</button>
+            </div>
+
+            <div class="right-panel">
+                <h1>REGISTRATION</h1>
+
+                <p class="instructions">
+                    Please fill out all required fields in the registration form with accurate information.
+                </p>
+
+                <form>
+                    <label>First Name</label>
+                    <input type="text">
+
+                    <label>Last Name</label>
+                    <input type="text">
+
+                    <div class="row">
+                        <div>
+                            <label>Age</label>
+                            <input type="number">
+                        </div>
+                        <div>
+                            <label>Contact Number</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <label>Email</label>
+                    <input type="email">
+
+                    <label>Enter your username</label>
+                    <input type="text">
+
+                    <label>Enter your password</label>
+                    <input type="password">
+
+                    <div class="terms">
+                        <input type="checkbox">
+                        <span>I accept the Terms of Use and Privacy Policy</span>
+                    </div>
+
+                    <button class="submit-btn">Create my account</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        Ignacio Charlene | 9-E ©2026
+    </footer>
+
+</body>
+</html>
